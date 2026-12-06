@@ -30,7 +30,7 @@ Jun He\*, **Junyan Ye\***, et al.
 **Junyan Ye\***, Leiqi Zhu\*, Yuncheng Guo, Dongzhi Jiang, Zilong Huang, Yifan Zhang, Zhiyuan Yan, Haohuan Fu, Conghui He, Weijia Li.
 
 
-- <span class="preprint-tag">Arxiv</span> [Echo-4o: Harnessing the Power of GPT-4o Synthetic Images for Improved Image Generation](https://arxiv.org/abs/2508.09987) <a href="https://github.com/yejy53/Echo-4o"><img class="github-badge" src="https://img.shields.io/github/stars/yejy53/Echo-4o?style=social&label=Stars"></a><br>
+- <span class="conference-tag">AAAI 2027</span> [Echo-4o: Harnessing the Power of GPT-4o Synthetic Images for Improved Image Generation](https://arxiv.org/abs/2508.09987) <a href="https://github.com/yejy53/Echo-4o"><img class="github-badge" src="https://img.shields.io/github/stars/yejy53/Echo-4o?style=social&label=Stars"></a><br>
 **Junyan Ye\***, Dongzhi Jiang\*, Zihao Wang, Leqi Zhu, Zhenghao Hu, Zilong Huang, Jun He, Zhiyuan Yan, Jinghua Yu, Hongsheng Li, Conghui He, Weijia Li.
 
 
