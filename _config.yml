@@ -22,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Junyan Ye"
-  avatar           : "images/self-homepage.png"
+  avatar           : "images/avatar.svg"
   bio              : "Sun Yat-sen University"
   location         : "Zhuhai, China"
   employer         :

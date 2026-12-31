@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Visual Coding Emblem">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2F7"/>
+    </linearGradient>
+
+    <linearGradient id="codeCardGrad" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#BFDBFE"/>
+    </linearGradient>
+
+    <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+
+    <linearGradient id="cubeRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+
+    <radialGradient id="orbGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="55%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </radialGradient>
+
+    <filter id="cardShadow" x="-18%" y="-18%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.11"/>
+    </filter>
+
+    <filter id="softShadow" x="-20%" y="-20%" width="145%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1E293B" flood-opacity="0.16"/>
+    </filter>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.25" fill="#94A3B8" opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <!-- Base editorial canvas -->
+  <rect width="512" height="512" fill="url(#bgGrad)"/>
+  <rect width="512" height="512" fill="url(#dotGrid)"/>
+
+  <!-- Subtle drafting frame corner ticks -->
+  <g stroke="#CBD5E1" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M36 58 V36 H58"/>
+    <path d="M454 36 H476 V58"/>
+    <path d="M36 454 V476 H58"/>
+    <path d="M454 476 H476 V454"/>
+  </g>
+
+  <!-- Clean node-graph flow from code card bottom port to visual canvas left port -->
+  <path d="M 134 282 C 134 344, 146 362, 184 362"
+        fill="none" stroke="#94A3B8" stroke-width="2.2" stroke-dasharray="5 5" stroke-linecap="round"/>
+
+  <!-- Layer 1 (Back-Left): Minimalist Code Window -->
+  <g filter="url(#softShadow)">
+    <rect x="62" y="66" width="254" height="212" rx="18" fill="url(#codeCardGrad)" stroke="#334155" stroke-width="1.5"/>
+    <!-- Window dots -->
+    <circle cx="88" cy="92" r="4.5" fill="#475569"/>
+    <circle cx="104" cy="92" r="4.5" fill="#475569"/>
+    <circle cx="120" cy="92" r="4.5" fill="#475569"/>
+    <!-- Subtle </> code mark in top-right -->
+    <g stroke="#64748B" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+      <polyline points="266,87 260,92 266,97"/>
+      <line x1="276" y1="85" x2="271" y2="99"/>
+      <polyline points="282,87 288,92 282,97"/>
+    </g>
+    <line x1="63" y1="112" x2="315" y2="112" stroke="#334155" stroke-width="1" opacity="0.7"/>
+
+    <!-- Minimalist syntax bars -->
+    <rect x="88" y="134" width="44" height="10" rx="5" fill="#93C5FD"/>
+    <rect x="142" y="134" width="76" height="10" rx="5" fill="#E2E8F0" opacity="0.88"/>
+    <rect x="228" y="134" width="32" height="10" rx="5" fill="#64748B"/>
+
+    <rect x="108" y="160" width="58" height="10" rx="5" fill="#A5B4FC"/>
+    <rect x="176" y="160" width="84" height="10" rx="5" fill="#475569"/>
+
+    <rect x="108" y="186" width="36" height="10" rx="5" fill="#FBBF24"/>
+    <rect x="154" y="186" width="66" height="10" rx="5" fill="#60A5FA"/>
+    <rect x="230" y="186" width="42" height="10" rx="5" fill="#334155"/>
+
+    <rect x="108" y="212" width="78" height="10" rx="5" fill="#94A3B8" opacity="0.7"/>
+    <rect x="196" y="212" width="46" height="10" rx="5" fill="#475569"/>
+
+    <rect x="88" y="238" width="38" height="10" rx="5" fill="#93C5FD" opacity="0.85"/>
+    <rect x="136" y="238" width="12" height="10" rx="3" fill="#F59E0B"/>
+  </g>
+
+  <!-- Code output port dot -->
+  <circle cx="134" cy="278" r="5" fill="#F8FAFC" stroke="#475569" stroke-width="2.2"/>
+
+  <!-- Layer 2 (Front-Right): Visual Canvas (2D + Vector + 3D) -->
+  <g filter="url(#cardShadow)">
+    <rect x="184" y="182" width="266" height="264" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+    <!-- Subtle internal composition guides -->
+    <line x1="210" y1="398" x2="424" y2="398" stroke="#F1F5F9" stroke-width="1.4"/>
+    <line x1="317" y1="204" x2="317" y2="424" stroke="#F1F5F9" stroke-width="1.4"/>
+
+    <!-- Soft warm orb (Code-to-Image / light & color) cleanly spaced upper-right -->
+    <circle cx="384" cy="242" r="27" fill="url(#orbGrad)"/>
+
+    <!-- Clean cubic Bezier curve framing the bottom-left around the cube (Editable SVG / Motion) -->
+    <path d="M 218 402 C 218 352, 232 232, 314 224"
+          fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+    <!-- Tangent handle on top anchor -->
+    <line x1="314" y1="224" x2="256" y2="224" stroke="#64748B" stroke-width="1.5"/>
+    <circle cx="256" cy="224" r="4" fill="#FFFFFF" stroke="#64748B" stroke-width="1.8"/>
+    <!-- Anchor nodes -->
+    <rect x="213" y="397" width="10" height="10" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="2.2"/>
+    <rect x="309" y="219" width="10" height="10" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="2.2"/>
+
+    <!-- Crisp Isometric 3D Cube (Code-to-3D) centered hero -->
+    <g transform="translate(8, 8)">
+      <!-- Subtle soft ground ellipse -->
+      <ellipse cx="308" cy="396" rx="54" ry="11" fill="#1E293B" opacity="0.06"/>
+      <!-- Top face -->
+      <polygon points="308,248 372,283 308,318 244,283" fill="url(#cubeTop)" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Left face -->
+      <polygon points="244,283 308,318 308,388 244,353" fill="url(#cubeLeft)" stroke="#1D4ED8" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Right face -->
+      <polygon points="308,318 372,283 372,353 308,388" fill="url(#cubeRight)" stroke="#1E3A8A" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Crisp front specular ridge -->
+      <polyline points="244,283 308,318 372,283" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.7" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Canvas input port dot on left edge -->
+  <circle cx="184" cy="362" r="5.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+</svg>

@@ -91,16 +91,14 @@
   }
 
   img {
-    max-width: 175px;
+    max-width: 164px;
     min-width: 75px;
-    
-    /* ------------- 修改这里 ------------- */
-    border-radius: 15px; /* 15px 是圆角方形，如果想要直角方形改成 0px */
-    /* ---------------------------------- */
+    border-radius: 14px;
 
     @include breakpoint($large) {
-      padding: 5px;
-      border: 1px solid $border-color;
+      padding: 0;
+      border: 1px solid #e5e7eb;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
     }
   }
 }
