@@ -27,3 +27,33 @@ My current research focuses on **Visual Coding** and **LLM Code Pre-training / M
 
 {% include_relative includes/pub.md %}
 
+<span class='anchor' id='open-source'></span>
+
+# Open Source Projects
+
+<div class="work-list">
+<div class="work-card">
+  <a class="work-thumb" href="https://github.com/PicoTrex/Awesome-Nano-Banana-images"><img src="images/papers/awesome-nano-banana.jpg" alt="Awesome-Nano-Banana-images"></a>
+  <div class="work-body">
+  <div class="work-title"><a href="https://github.com/PicoTrex/Awesome-Nano-Banana-images">Awesome-Nano-Banana-images: A Curated Collection of Generative AI Visuals</a></div>
+  <p class="work-desc">A curated open-source collection of prompts, examples, and creative visuals exploring modern generative image models.</p>
+  <div class="work-links">
+  <a class="work-pill" href="https://github.com/PicoTrex/Awesome-Nano-Banana-images">GitHub</a>
+  <a class="work-badge" href="https://github.com/PicoTrex/Awesome-Nano-Banana-images"><img src="https://img.shields.io/github/stars/PicoTrex/Awesome-Nano-Banana-images?style=social&label=Stars" alt="GitHub stars"></a>
+  </div>
+  </div>
+</div>
+<div class="work-card">
+  <a class="work-thumb" href="https://github.com/PicoTrex/GPT-ImgEval"><img src="images/papers/gpt-imgeval.jpg" alt="GPT-ImgEval"></a>
+  <div class="work-body">
+  <div class="work-title"><a href="https://arxiv.org/abs/2504.02782">GPT-ImgEval: A Comprehensive Benchmark for Diagnosing GPT-4o in Image Generation</a></div>
+  <p class="work-desc">A diagnostic benchmark and empirical analysis evaluating GPT-4o across image generation, image editing, and world-knowledge reasoning.</p>
+  <div class="work-links">
+  <a class="work-pill" href="https://arxiv.org/abs/2504.02782">Paper</a>
+  <a class="work-pill" href="https://github.com/PicoTrex/GPT-ImgEval">Code</a>
+  <a class="work-badge" href="https://github.com/PicoTrex/GPT-ImgEval"><img src="https://img.shields.io/github/stars/PicoTrex/GPT-ImgEval?style=social&label=Stars" alt="GitHub stars"></a>
+  </div>
+  </div>
+</div>
+</div>
+

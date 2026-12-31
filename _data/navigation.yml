@@ -8,3 +8,6 @@ main:
 
   - title: "Selected Works"
     url: "/#publications"
+
+  - title: "Open Source"
+    url: "/#open-source"
