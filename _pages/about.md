@@ -19,10 +19,10 @@ My current research focuses on **Visual Coding** and **LLM Code Pre-training / M
 # News
 
 <ul class="news-list">
+  <li><span class="news-date">2026.12</span><span>Released <a href="https://arxiv.org/abs/2612.39129">Visual Coding: From Human Intent to Executable Visual Artifacts</a>, a comprehensive technical survey on generating, editing, and verifying visual artifacts with code.</span></li>
   <li><span class="news-date">2026.09</span><span>Released <a href="https://github.com/yejy53/Editable-Design">Editable Visual Design</a>, a coding-agent-driven framework for creating editable, layered visual artifacts.</span></li>
   <li><span class="news-date">2026.07</span><span>Released <a href="https://github.com/micky-li-hd/VideoCoCo">VideoCoCo</a>, an agentic dual-engine framework using executable Blender code as a chain of thought for physically consistent video generation.</span></li>
   <li><span class="news-date">2026.05</span><span>Released <a href="https://github.com/yejy53/GenClaw">GenClaw</a>, exploring code-driven agentic image generation that thinks, sketches with code, and renders.</span></li>
-  <li><span class="news-date">2025.12</span><span>Released <a href="https://github.com/yejy53/RealGen">RealGen</a>, a detector-guided reward framework for photorealistic text-to-image generation.</span></li>
 </ul>
 
 {% include_relative includes/pub.md %}

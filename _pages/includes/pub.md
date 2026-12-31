@@ -6,6 +6,18 @@
 
 <div class="work-list">
 <div class="work-card">
+  <a class="work-thumb" href="https://github.com/micky-li-hd/visual-coding-survey"><img src="images/papers/visual-coding.jpg" alt="Visual Coding: From Human Intent to Executable Visual Artifacts"></a>
+  <div class="work-body">
+  <div class="work-title"><a href="https://arxiv.org/abs/2612.39129">Visual Coding: From Human Intent to Executable Visual Artifacts</a></div>
+  <p class="work-desc">A comprehensive technical survey of visual coding—translating human intent into executable programs and editable visual artifacts across web, graphics, CAD/3D, animation, and design.</p>
+  <div class="work-links">
+  <a class="work-pill" href="https://arxiv.org/abs/2612.39129">Paper</a>
+  <a class="work-pill" href="https://github.com/micky-li-hd/visual-coding-survey">Code</a>
+  <a class="work-badge" href="https://github.com/micky-li-hd/visual-coding-survey"><img src="https://img.shields.io/github/stars/micky-li-hd/visual-coding-survey?style=social&label=Stars" alt="GitHub stars"></a>
+  </div>
+  </div>
+</div>
+<div class="work-card">
   <a class="work-thumb" href="https://github.com/yejy53/Editable-Design"><img src="images/papers/editable-design.jpg" alt="Editable Visual Design"></a>
   <div class="work-body">
   <div class="work-title"><a href="https://arxiv.org/abs/2609.04034">Editable Visual Design</a></div>
@@ -50,18 +62,6 @@
   <a class="work-pill" href="https://arxiv.org/abs/2512.00473">Paper</a>
   <a class="work-pill" href="https://github.com/yejy53/RealGen">Code</a>
   <a class="work-badge" href="https://github.com/yejy53/RealGen"><img src="https://img.shields.io/github/stars/yejy53/RealGen?style=social&label=Stars" alt="GitHub stars"></a>
-  </div>
-  </div>
-</div>
-<div class="work-card">
-  <a class="work-thumb" href="https://github.com/yejy53/Echo-4o"><img src="images/papers/echo-4o.jpg" alt="Echo-4o"></a>
-  <div class="work-body">
-  <div class="work-title"><a href="https://arxiv.org/abs/2508.09987">Echo-4o: Harnessing the Power of GPT-4o Synthetic Images for Improved Image Generation</a></div>
-  <p class="work-desc">Distilling a large-scale synthetic image dataset (~180K samples) to strengthen complex instruction following, multi-reference generation, and imagination.</p>
-  <div class="work-links">
-  <a class="work-pill" href="https://arxiv.org/abs/2508.09987">Paper</a>
-  <a class="work-pill" href="https://github.com/yejy53/Echo-4o">Code</a>
-  <a class="work-badge" href="https://github.com/yejy53/Echo-4o"><img src="https://img.shields.io/github/stars/yejy53/Echo-4o?style=social&label=Stars" alt="GitHub stars"></a>
   </div>
   </div>
 </div>
