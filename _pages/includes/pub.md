@@ -18,6 +18,18 @@
   </div>
 </div>
 <div class="work-card">
+  <a class="work-thumb" href="https://github.com/micky-li-hd/VideoCoCo"><img src="images/papers/videococo.jpg" alt="VideoCoCo"></a>
+  <div class="work-body">
+  <div class="work-title"><a href="https://arxiv.org/abs/2607.27380">VideoCoCo: Code-as-CoT for Physically-Consistent Video Generation via an Agentic Dual-Engine System</a></div>
+  <p class="work-desc">An agentic dual-engine framework where executable Blender code serves as a process-level chain of thought to synthesize physics-faithful drafts for video generation.</p>
+  <div class="work-links">
+  <a class="work-pill" href="https://arxiv.org/abs/2607.27380">Paper</a>
+  <a class="work-pill" href="https://github.com/micky-li-hd/VideoCoCo">Code</a>
+  <a class="work-badge" href="https://github.com/micky-li-hd/VideoCoCo"><img src="https://img.shields.io/github/stars/micky-li-hd/VideoCoCo?style=social&label=Stars" alt="GitHub stars"></a>
+  </div>
+  </div>
+</div>
+<div class="work-card">
   <a class="work-thumb" href="https://github.com/yejy53/GenClaw"><img src="images/papers/genclaw.jpg" alt="GenClaw"></a>
   <div class="work-body">
   <div class="work-title"><a href="https://arxiv.org/abs/2605.30248">GenClaw: Code-Driven Agentic Image Generation</a></div>
@@ -26,18 +38,6 @@
   <a class="work-pill" href="https://arxiv.org/abs/2605.30248">Paper</a>
   <a class="work-pill" href="https://github.com/yejy53/GenClaw">Code</a>
   <a class="work-badge" href="https://github.com/yejy53/GenClaw"><img src="https://img.shields.io/github/stars/yejy53/GenClaw?style=social&label=Stars" alt="GitHub stars"></a>
-  </div>
-  </div>
-</div>
-<div class="work-card">
-  <a class="work-thumb" href="https://github.com/PicoTrex/Mind-Brush"><img src="images/papers/mind-brush.jpg" alt="Mind-Brush"></a>
-  <div class="work-body">
-  <div class="work-title"><a href="https://arxiv.org/abs/2602.01756">Mind-Brush: Integrating Agentic Cognitive Search and Reasoning into Image Generation</a></div>
-  <p class="work-desc">An agentic "Think–Research–Create" paradigm unifying intent analysis, multimodal search, and knowledge reasoning for image generation.</p>
-  <div class="work-links">
-  <a class="work-pill" href="https://arxiv.org/abs/2602.01756">Paper</a>
-  <a class="work-pill" href="https://github.com/PicoTrex/Mind-Brush">Code</a>
-  <a class="work-badge" href="https://github.com/PicoTrex/Mind-Brush"><img src="https://img.shields.io/github/stars/PicoTrex/Mind-Brush?style=social&label=Stars" alt="GitHub stars"></a>
   </div>
   </div>
 </div>
