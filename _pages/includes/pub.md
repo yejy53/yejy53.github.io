@@ -13,7 +13,6 @@
   <div class="work-links">
   <a class="work-pill" href="https://arxiv.org/abs/2612.39129">Paper</a>
   <a class="work-pill" href="https://github.com/micky-li-hd/visual-coding-survey">Code</a>
-  <a class="work-badge" href="https://github.com/micky-li-hd/visual-coding-survey"><img src="https://img.shields.io/github/stars/micky-li-hd/visual-coding-survey?style=social&label=Stars" alt="GitHub stars"></a>
   </div>
   </div>
 </div>
@@ -25,7 +24,6 @@
   <div class="work-links">
   <a class="work-pill" href="https://arxiv.org/abs/2609.04034">Paper</a>
   <a class="work-pill" href="https://github.com/yejy53/Editable-Design">Code</a>
-  <a class="work-badge" href="https://github.com/yejy53/Editable-Design"><img src="https://img.shields.io/github/stars/yejy53/Editable-Design?style=social&label=Stars" alt="GitHub stars"></a>
   </div>
   </div>
 </div>
@@ -37,7 +35,6 @@
   <div class="work-links">
   <a class="work-pill" href="https://arxiv.org/abs/2607.27380">Paper</a>
   <a class="work-pill" href="https://github.com/micky-li-hd/VideoCoCo">Code</a>
-  <a class="work-badge" href="https://github.com/micky-li-hd/VideoCoCo"><img src="https://img.shields.io/github/stars/micky-li-hd/VideoCoCo?style=social&label=Stars" alt="GitHub stars"></a>
   </div>
   </div>
 </div>
@@ -49,7 +46,6 @@
   <div class="work-links">
   <a class="work-pill" href="https://arxiv.org/abs/2605.30248">Paper</a>
   <a class="work-pill" href="https://github.com/yejy53/GenClaw">Code</a>
-  <a class="work-badge" href="https://github.com/yejy53/GenClaw"><img src="https://img.shields.io/github/stars/yejy53/GenClaw?style=social&label=Stars" alt="GitHub stars"></a>
   </div>
   </div>
 </div>
@@ -61,7 +57,6 @@
   <div class="work-links">
   <a class="work-pill" href="https://arxiv.org/abs/2512.00473">Paper</a>
   <a class="work-pill" href="https://github.com/yejy53/RealGen">Code</a>
-  <a class="work-badge" href="https://github.com/yejy53/RealGen"><img src="https://img.shields.io/github/stars/yejy53/RealGen?style=social&label=Stars" alt="GitHub stars"></a>
   </div>
   </div>
 </div>
