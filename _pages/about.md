@@ -10,9 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Greetings! I'm a Master student at **Sun Yat-sen University (SYSU)**, advised by Prof. [Weijia Li](https://liweijia.github.io/). I received my B.E. degree from Sun Yat-sen University in 2024.
-
-My current research focuses on **Visual Coding** and **LLM Code Pre-training / Mid-training**. In particular, I study **Code2Anything** (Image, 3D, Video)—representing and generating diverse visual content through LLM-generated code.
+Hi! My research focuses on **Visual Coding** and **LLM Code Pre-training / Mid-training**. In particular, I study **Code2Anything** (Image, 3D, Video)—representing and generating diverse visual content through LLM-generated code.
 
 <span class='anchor' id='news'></span>
 
