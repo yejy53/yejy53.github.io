@@ -16,8 +16,10 @@
   <div class="author__urls-wrapper">
     <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
     <ul class="author__urls social-icons">
-      {% if site.description %}
-        <li><div style="white-space: normal; margin-bottom: 1em;">{{ site.description }}</div></li>
+      {% if author.advisor %}
+        <li><div class="author__desc">Master student, advised by {% if author.advisor_url %}<a href="{{ author.advisor_url }}">{{ author.advisor }}</a>{% else %}{{ author.advisor }}{% endif %}.</div></li>
+      {% elsif site.description %}
+        <li><div class="author__desc">{{ site.description }}</div></li>
       {% endif %}
       {% if author.location %}
         <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.location }}</li>

@@ -24,6 +24,8 @@ author:
   name             : "Junyan Ye"
   avatar           : "images/avatar.svg"
   bio              : "Sun Yat-sen University"
+  advisor          : "Prof. Weijia Li"
+  advisor_url      : "https://liweijia.github.io/"
   location         : "Zhuhai, China"
   employer         :
   pubmed           : 
